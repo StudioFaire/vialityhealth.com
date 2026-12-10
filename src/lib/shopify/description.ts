@@ -11,6 +11,7 @@ const STATIC_REPLACEMENTS: [string, string][] = [
   ["{{act}}", "ACTH"],
   ["{{sc}}", "stem cell"],
   ["{{cr}}", "controlled research"],
+  ["{{rc}}", "research compounds"],
   ["{{ax}}", "Adamax"],
   ["{{sm}}", "Semax"],
   ["{{ip}}", "Ipamorelin"],
