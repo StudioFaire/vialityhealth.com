@@ -18,6 +18,9 @@ const STATIC_REPLACEMENTS: [string, string][] = [
   ["{{bp17}}", "BPC-157"],
   ["{{tuber}}", "TB-500"],
   ["{{kv}}", "KPV"],
+  ["{{lr}}", "laboratory reconstitution"],
+  ["{{ba}}", "benzyl alcohol"],
+  ["{{bw}}", "bacteriostatic water"],
 ];
 
 export function applyStaticReplacements(text: string): string {
