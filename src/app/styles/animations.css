@@ -19,9 +19,14 @@
   100% { opacity: 0.2; }
 }
 
+@keyframes ping-snug {
+  75%, 100% { transform: scale(1.1, 1.4); opacity: 0; }
+}
+
 @theme {
   --animate-fade-in: fadeIn 0.3s ease-in-out;
   --animate-fade-out: fadeOut 0.3s ease-in-out;
   --animate-blink: blink 1.4s both infinite;
+  --animate-ping-snug: ping-snug 1s cubic-bezier(0, 0, 0.2, 1) infinite;
   --animate-marquee-banner: marquee-banner 45s linear infinite;
 }

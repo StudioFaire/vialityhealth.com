@@ -249,21 +249,20 @@ export function HomePage({ featuredProducts }: { featuredProducts: ShopifyProduc
       </section>
 
       {/* ── WhatsApp ────────────────────────────────────────── */}
-      <a
-        className="fixed bottom-6 right-6 z-50"
-        href="https://wa.me/61416505437"
-        aria-label="Chat on WhatsApp"
-      >
-        <Image
-          src="/images/ChatOnWhatsAppButton/WhiteTheme/WhatsAppButtonWhiteSmall.svg"
-          alt="Chat on WhatsApp"
-          className="w-48"
-          height={72}
-          sizes="(max-width: 1440px) 1440px, (max-width: 1024px) 1024px, (max-width: 768px) 768px"
-          priority
-          width={320}
-        />
-      </a>
+      <span className="fixed bottom-6 right-6 z-50 grid place-content-center">
+        <span className="absolute inset-0 animate-ping-snug rounded-[12.5px] bg-green-400"></span>
+        <a className="relative" href="https://wa.me/61416505437" aria-label="Chat on WhatsApp">
+          <Image
+            src="/images/ChatOnWhatsAppButton/WhiteTheme/WhatsAppButtonWhiteSmall.svg"
+            alt="Chat on WhatsApp"
+            className="w-48"
+            height={72}
+            sizes="(max-width: 1440px) 1440px, (max-width: 1024px) 1024px, (max-width: 768px) 768px"
+            priority
+            width={320}
+          />
+        </a>
+      </span>
     </>
   );
 }
